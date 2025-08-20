@@ -18,7 +18,7 @@ body{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
-h4 {
+.header--subheader {
     color: gray;
     font-size: 21px;
     font-family: Verdana, Geneva, Tahoma, sans-serif; 
