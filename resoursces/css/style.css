@@ -23,8 +23,15 @@ body{
     font-size: 21px;
     font-family: Verdana, Geneva, Tahoma, sans-serif; 
 }
+
 /*Links*/
 .link--cta{
     color: aquamarine;
     font-size: 16px;
+}
+
+/*logos*/
+.logo {
+    text-align: right;
+    color: gray;
 }
